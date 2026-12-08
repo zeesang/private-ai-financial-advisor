@@ -103,7 +103,7 @@ MODEL = "qwen3:8b"          # Ollama model to use
 
 All data stays on your machine.
 
-`data_agent.py` and `advisor.py` both verify at startup that Ollama resolves to `127.x.x.x`:
+`data_agent.py` and `financial_advisor_discretionary.py` both verify at startup that Ollama resolves to `127.x.x.x`:
 
 ```python
 import socket
