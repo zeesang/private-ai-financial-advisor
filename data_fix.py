@@ -1,9 +1,4 @@
 # -*- coding: utf-8 -*-
-"""
-Created on Wed Nov 18 15:55:40 2026
-
-@author: zeren
-"""
 
 import pandas as pd
 import re
