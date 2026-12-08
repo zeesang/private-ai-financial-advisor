@@ -153,4 +153,5 @@ Start with the categories that matter to your budget and add keywords as you rev
 ## Related
 
 - Medium article: [Here's How to Build Your Personal Private AI Financial Advisor with Your PC](#)
+- GitHub: [zeesang/private-ai-financial-advisor](https://github.com/zeesang/private-ai-financial-advisor)
 - Built with AI assistance (smolagents + Claude)
